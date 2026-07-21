@@ -1,0 +1,6 @@
+{
+  "name": "AI Auto Trading Platform",
+  "description": "Enterprise trading platform foundation built for local execution on Kali Linux with Clean Architecture, FastAPI, PostgreSQL, and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

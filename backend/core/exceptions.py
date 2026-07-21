@@ -1,0 +1,2 @@
+class TradingException(Exception):
+    pass
